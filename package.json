@@ -1,0 +1,45 @@
+{
+  "name": "transcribsi-mcp",
+  "version": "1.0.0",
+  "description": "Official MCP server and CLI for Transcrib.si: fast multilingual audio and video transcription (99+ languages, SRT/VTT/DOCX, Whisper + speaker diarization).",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "transcribsi-mcp": "src/index.mjs",
+    "transcribsi": "src/cli.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/index.mjs",
+    "cli": "node src/cli.mjs",
+    "check": "node -c src/index.mjs && node -c src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "transcribsi",
+    "speech-to-text",
+    "transcription",
+    "whisper",
+    "audio-to-text",
+    "diarization",
+    "subtitles",
+    "srt",
+    "vtt",
+    "cli"
+  ],
+  "homepage": "https://transcrib.si/docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kymaman/transcribsi-mcp.git"
+  }
+}
